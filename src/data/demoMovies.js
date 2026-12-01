@@ -1,0 +1,88 @@
+import kgfPoster from "../assets/kgf.jpg";
+import kgf3Cover from "../assets/kgf3.jpg";
+import salaarPoster from "../assets/salaar.jpg";
+import dhurandharPoster from "../assets/dhurandhar.jpg";
+import marcoPoster from "../assets/marco.avif";
+import seethaPoster from "../assets/seetha.jpg";
+import sheershaPoster from "../assets/sheersha.jpg";
+
+export const DEMO_MOVIES = [
+  {
+    id: "demo-1",
+    name: "K.G.F: Chapter 1",
+    genre: "Action, Crime, Drama",
+    year: "2018",
+    duration: "2h 36m",
+    rating: "8.2",
+    match: "98%",
+    cast: "Yash, Srinidhi Shetty, Ramachandra Raju, Anant Nag",
+    dese: "In the 1970s, a fierce rebel rises against brutal oppression in the Kolar Gold Fields to fulfill a promise to his dying mother.",
+    poster: kgfPoster,
+    cover: kgf3Cover,
+  },
+  {
+    id: "demo-2",
+    name: "Salaar",
+    genre: "Action, Thriller",
+    year: "2023",
+    duration: "2h 55m",
+    rating: "7.8",
+    match: "96%",
+    cast: "Prabhas, Prithviraj Sukumaran, Shruti Haasan",
+    dese: "A gang leader makes a promise to a dying friend by taking on other criminal gangs in a ruthless dystopian city-state.",
+    poster: salaarPoster,
+    cover: salaarPoster,
+  },
+  {
+    id: "demo-3",
+    name: "Marco",
+    genre: "Action, Crime",
+    year: "2024",
+    duration: "2h 25m",
+    rating: "7.9",
+    match: "94%",
+    cast: "Unni Mukundan, Siddique, Jagadish",
+    dese: "When his foster brother is brutally murdered, Marco unleashes relentless vengeance against the underworld.",
+    poster: marcoPoster,
+    cover: marcoPoster,
+  },
+  {
+    id: "demo-4",
+    name: "Dhurandhar",
+    genre: "Action, Drama",
+    year: "2025",
+    duration: "2h 40m",
+    rating: "8.4",
+    match: "97%",
+    cast: "Ranveer Singh, Sanjay Dutt, Akshaye Khanna",
+    dese: "An intense espionage action drama following covert operatives deep behind enemy lines.",
+    poster: dhurandharPoster,
+    cover: dhurandharPoster,
+  },
+  {
+    id: "demo-5",
+    name: "Sita Ramam",
+    genre: "Romance, Drama",
+    year: "2022",
+    duration: "2h 43m",
+    rating: "8.5",
+    match: "99%",
+    cast: "Dulquer Salmaan, Mrunal Thakur, Rashmika Mandanna",
+    dese: "An orphaned soldier's life changes forever after he receives a letter from a mysterious woman named Sita.",
+    poster: seethaPoster,
+    cover: seethaPoster,
+  },
+  {
+    id: "demo-6",
+    name: "Shershaah",
+    genre: "Action, Biography, Drama",
+    year: "2021",
+    duration: "2h 15m",
+    rating: "8.3",
+    match: "95%",
+    cast: "Sidharth Malhotra, Kiara Advani",
+    dese: "The inspiring story of Indian Army Captain Vikram Batra, whose bravery during the Kargil War earned him the Param Vir Chakra.",
+    poster: sheershaPoster,
+    cover: sheershaPoster,
+  },
+];
